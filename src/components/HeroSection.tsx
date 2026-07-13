@@ -8,7 +8,7 @@ const floatAnimation = {
   rotate: [-2, 2, -2],
   transition: {
     duration: 5,
-    ease: "easeInOut",
+    ease: "easeInOut" as const,
     repeat: Infinity,
     repeatType: "loop" as const,
   },
@@ -19,7 +19,7 @@ const glowPulse = {
   scale: [0.9, 1.1, 0.9],
   transition: {
     duration: 3,
-    ease: "easeInOut",
+    ease: "easeInOut" as const,
     repeat: Infinity,
   },
 };
