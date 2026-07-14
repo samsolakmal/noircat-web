@@ -50,7 +50,7 @@ export default function HeroSection() {
             >
               <span className="flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#00d4ff]/20 bg-[#00d4ff]/[0.06] text-[#00d4ff] text-xs font-semibold tracking-widest uppercase">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#00d4ff] animate-pulse" />
-                Now Live on Solana
+                Now Live on Robinhood
               </span>
             </motion.div>
 

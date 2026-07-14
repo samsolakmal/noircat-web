@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "crypto",
     "meme coin",
     "DeFi",
-    "Solana",
+    "Robinhood",
     "token",
     "NFT",
   ],

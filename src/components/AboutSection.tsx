@@ -84,7 +84,7 @@ export default function AboutSection() {
             className="text-white/45 text-base lg:text-lg max-w-2xl mx-auto leading-relaxed"
           >
             NoirCat ($NOIR) is not just another meme coin. It&apos;s a movement.
-            A darknet phantom prowling the Solana blockchain with surgical precision,
+            A darknet phantom prowling the Robinhood blockchain with surgical precision,
             radical transparency, and a community sharper than midnight.
           </motion.p>
         </div>
@@ -113,7 +113,7 @@ export default function AboutSection() {
                 </h3>
                 <p className="text-white/50 leading-relaxed mb-6">
                   NoirCat emerges from the darkest corner of the crypto ecosystem —
-                  a stealthy apex predator built on Solana&apos;s lightning-fast rails.
+                  a stealthy apex predator built on Robihood&apos;s lightning-fast rails.
                   No venture capital. No pre-sales. No insider advantages. Just pure,
                   uncut market mechanics in the hands of the people.
                 </p>
@@ -128,7 +128,7 @@ export default function AboutSection() {
                 {[
                   { label: "Fair Launch", icon: "⚖️" },
                   { label: "Renounced Contract", icon: "📜" },
-                  { label: "Solana Chain", icon: "⚡" },
+                  { label: "Robinhood Chain", icon: "⚡" },
                   { label: "Community DAO", icon: "🗳️" },
                 ].map((item, i) => (
                   <motion.div
